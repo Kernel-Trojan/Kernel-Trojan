@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satyam Suman</title>
+  <meta name="description" content="Satyam Suman, second-year B.Tech Artificial Intelligence student at IIT Gandhinagar (2025–2029). Competitive programming, software development and AI projects.">
+  <meta name="author" content="Satyam Suman">
+  <meta name="theme-color" content="#0E1113">
+  <link rel="canonical" href="https://kernel-trojan.github.io/Kernel-Trojan/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kernel-trojan.github.io/Kernel-Trojan/">
+  <meta property="og:title" content="Satyam Suman">
+  <meta property="og:description" content="B.Tech AI at IIT Gandhinagar. Competitive programming, software development and AI projects.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Fonts load online; fall back to system fonts offline. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar__in">
+      <a class="brand" href="#about">Satyam Suman</a>
+      <nav class="tabs" aria-label="Sections">
+        <a href="#about" data-win>About</a>
+        <a href="#skills" data-win>Skills</a>
+        <a href="#cp" data-win>CP</a>
+        <a href="#projects" data-win>Projects</a>
+        <a href="#pors" data-win>PoRs</a>
+        <a href="#contact" data-win>Contact</a>
+      </nav>
+      <button type="button" class="kbtn" data-open-palette aria-label="Open command palette"><span data-mod>Ctrl</span>+K</button>
+      <a class="avatar" href="https://github.com/Kernel-Trojan" target="_blank" rel="noopener" aria-label="Satyam on GitHub">
+        <img src="assets/photo.jpg" alt="" width="36" height="36">
+      </a>
+    </div>
+  </header>
+
+  <!--
+    EDITING GUIDE
+    Everything is plain HTML in this file; no build step.
+    Project: copy one <li class="proj"> inside #projects.
+    PoR: copy one <li class="item"> inside #pors.
+    Photo: replace assets/photo.jpg with a square image (same file name).
+  -->
+
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <main id="main">
+
+    <section class="hero" id="top" data-panel="about" aria-labelledby="hero-name">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <img class="hero__photo" src="assets/photo.jpg" alt="Satyam's profile picture" width="72" height="72">
+          <h1 class="name" id="hero-name" aria-label="Satyam Suman">Satyam Suman</h1>
+          <p class="focus">AI <span>·</span> Quant <span>·</span> Competitive Programming<i class="caret" aria-hidden="true"></i></p>
+          <p class="sub">B.Tech, Artificial Intelligence · IIT Gandhinagar · 2025–2029</p>
+          <p class="links">
+            <a href="mailto:satyam.suman2008@gmail.com">Email</a>
+            <a href="https://github.com/Kernel-Trojan" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/satyamsuman1/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://codeforces.com/profile/Kernel_Trojan" target="_blank" rel="noopener">Codeforces</a>
+          </p>
+        </div>
+        <figure class="sim" aria-label="Animated illustration: simulated price paths and a model's training loss going down">
+          <canvas id="sim" aria-hidden="true"></canvas>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="about" data-panel="about" aria-labelledby="h-about">
+      <div class="wrap">
+        <h2 id="h-about"><span class="n">01</span>About</h2>
+        <div class="about">
+          <p>
+            I'm Satyam Suman. I'm in my second year of a B.Tech in Artificial Intelligence at IIT Gandhinagar.
+            I do competitive programming, software development and AI projects, and I'm working towards
+            roles in AI and quant.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="skills" data-panel="skills" aria-labelledby="h-skills">
+      <div class="wrap">
+        <h2 id="h-skills"><span class="n">02</span>Skills</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd><span>Python</span><span>C++</span></dd></div>
+          <div><dt>ML &amp; data</dt><dd><span>PyTorch</span><span>scikit-learn</span><span>NumPy</span><span>pandas</span><span>Matplotlib</span></dd></div>
+          <div><dt>Tools</dt><dd><span>Git</span><span>Linux</span><span>Docker</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sec" id="cp" data-panel="cp" aria-labelledby="h-cp">
+      <div class="wrap">
+        <h2 id="h-cp"><span class="n">03</span>Competitive programming</h2>
+        <ul class="cp">
+          <li data-platform="codeforces"><a href="https://codeforces.com/profile/Kernel_Trojan" target="_blank" rel="noopener"><b>Codeforces</b><span>Kernel_Trojan</span><em class="rating" hidden></em></a></li>
+          <li data-platform="atcoder"><a href="https://atcoder.jp/users/Kernel_Trojan" target="_blank" rel="noopener"><b>AtCoder</b><span>Kernel_Trojan</span><em class="rating" hidden></em></a></li>
+          <li data-platform="codechef"><a href="https://www.codechef.com/users/kernel_trojan" target="_blank" rel="noopener"><b>CodeChef</b><span>kernel_trojan</span><em class="rating" hidden></em></a></li>
+          <li data-platform="leetcode"><a href="https://leetcode.com/u/Kernel_Trojan" target="_blank" rel="noopener"><b>LeetCode</b><span>Kernel_Trojan</span><em class="rating" hidden></em></a></li>
+        </ul>
+        <p class="cp__note" id="cp-note" hidden></p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE: hidden until there is something real (internship, research with a professor, TA).
+         To switch it on, remove these comment markers and add an "Experience" tab in the top bar.
+    <section class="sec" id="experience" aria-labelledby="h-exp">
+      <div class="wrap">
+        <h2 id="h-exp"><span class="n">--</span>Experience</h2>
+        <ul class="list">
+          <li class="item"><div class="item__h"><b>Role</b><span class="when">Mon YYYY – Mon YYYY</span></div><p>Where · one line on what I did</p></li>
+        </ul>
+      </div>
+    </section>
+    -->
+
+    <section class="sec" id="projects" data-panel="projects" aria-labelledby="h-proj">
+      <div class="wrap">
+        <h2 id="h-proj"><span class="n">04</span>Projects</h2>
+        <ul class="list">
+          <li class="proj" data-name="WaferMap" data-href="https://github.com/Kernel-Trojan/WaferMap-Defect-Classifier">
+            <div class="item__h"><a href="https://github.com/Kernel-Trojan/WaferMap-Defect-Classifier" target="_blank" rel="noopener">WaferMap Defect Classifier</a><span class="when">ES 335 · team of 2</span></div>
+            <p>Classifies defect patterns on wafer maps using k-means filters and logistic regression, with no backprop. Much of the code was written with AI tools, which the repo discloses.</p>
+            <p class="tags"><span>Python</span><span>scikit-learn</span><span>NumPy</span></p>
+          </li>
+          <li class="proj" data-name="Email-Scrapper" data-href="https://github.com/Kernel-Trojan/Email-Scrapper">
+            <div class="item__h"><a href="https://github.com/Kernel-Trojan/Email-Scrapper" target="_blank" rel="noopener">Email-Scrapper</a><span class="when">insIIT team · unfinished</span></div>
+            <p>Campus emails to MongoDB for the insIIT app. I wrote the Gmail fetch module for the team and joined the steps together in my fork. The API part is still a stub.</p>
+            <p class="tags"><span>Python</span><span>Gmail API</span><span>MongoDB</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="pors" data-panel="pors" aria-labelledby="h-pors">
+      <div class="wrap">
+        <h2 id="h-pors"><span class="n">05</span>PoRs</h2>
+        <ul class="list">
+          <li class="item">
+            <div class="item__h"><b>Technical Council, IIT Gandhinagar</b><span class="when">May 2026 – Apr 2027</span></div>
+            <p>General member · the umbrella body for IIT Gandhinagar's technical clubs</p>
+          </li>
+          <li class="item">
+            <div class="item__h"><b>Blithchron</b><span class="when">May 2026 – Apr 2027</span></div>
+            <p>Tech team member · IIT Gandhinagar's cultural fest</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="contact" data-panel="contact" aria-labelledby="h-contact">
+      <div class="wrap">
+        <h2 id="h-contact"><span class="n">06</span>Contact</h2>
+        <ul class="contact">
+          <li><span>Email</span><a href="mailto:satyam.suman2008@gmail.com">satyam.suman2008@gmail.com</a></li>
+          <li><span>GitHub</span><a href="https://github.com/Kernel-Trojan" target="_blank" rel="noopener">Kernel-Trojan</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/satyamsuman1/" target="_blank" rel="noopener">satyamsuman1</a></li>
+          <li><span>X</span><a href="https://x.com/kerneltrojan" target="_blank" rel="noopener">@kerneltrojan</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="foot"><div class="wrap"><span>© 2026 Satyam Suman</span><span class="keys"><span data-mod>Ctrl</span>+K to jump · ← → to switch tabs</span></div></footer>
+  </main>
+
+  <!-- Command palette -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="palette__box">
+      <label class="visually-hidden" for="palette-input">Jump to</label>
+      <input id="palette-input" class="palette__input" type="text" placeholder="Jump to…" autocomplete="off" spellcheck="false"
+             role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+      <ul id="palette-list" class="palette__list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- CP ratings: refreshed by tools/update_ratings.py; Codeforces is also fetched live -->
+  <script src="assets/data/ratings.js"></script>
+  <script src="assets/js/fx.js?v=4"></script>
+  <script src="assets/js/main.js?v=8"></script>
+</body>
+</html>

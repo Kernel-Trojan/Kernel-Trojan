@@ -1,0 +1,26 @@
+# Refreshes assets/data/ratings.js once a day. Only does anything if this site lives in a GitHub repo
+# (e.g. GitHub Pages). Elsewhere, run `python3 tools/update_ratings.py` by hand before uploading.
+name: Update CP ratings
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 09:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/update_ratings.py
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- assets/data/ratings.js && exit 0
+          git config user.name "Satyam Suman"
+          git config user.email "trojan.kernel@gmail.com"
+          git add assets/data/ratings.js
+          git commit -m "Update CP ratings"
+          git push

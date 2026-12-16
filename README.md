@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kernel-trojan.github.io/"><img src="https://img.shields.io/badge/Website-151A1D?style=for-the-badge&logo=googlechrome&logoColor=4FD1C5" alt="Website"></a>
+  <a href="https://kernel-trojan.github.io/Kernel-Trojan/"><img src="https://img.shields.io/badge/Website-151A1D?style=for-the-badge&logo=googlechrome&logoColor=4FD1C5" alt="Website"></a>
   <a href="https://www.linkedin.com/in/satyamsuman1/"><img src="https://img.shields.io/badge/LinkedIn-151A1D?style=for-the-badge&logo=linkedin&logoColor=4FD1C5" alt="LinkedIn"></a>
   <a href="mailto:satyam.suman2008@gmail.com"><img src="https://img.shields.io/badge/Email-151A1D?style=for-the-badge&logo=gmail&logoColor=4FD1C5" alt="Email"></a>
   <a href="https://x.com/kerneltrojan"><img src="https://img.shields.io/badge/X-151A1D?style=for-the-badge&logo=x&logoColor=4FD1C5" alt="X"></a>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kernel-trojan.github.io/"><b>kernel-trojan.github.io</b></a> → my portfolio
+  <a href="https://kernel-trojan.github.io/Kernel-Trojan/"><b>kernel-trojan.github.io/Kernel-Trojan</b></a> → my portfolio
 </p>
 
 <br>
