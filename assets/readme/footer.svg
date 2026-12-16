@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" width="1000" height="356" role="img" aria-labelledby="t">
+<title id="t">1% better every day for a year: 1.01 to the power 365 is about 37.8. 1% worse every day: 0.99 to the power 365 is about 0.03. Small edges compound, in markets, in practice and in life.</title>
+<style>
+  .l { font: 400 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B959C; letter-spacing: .5px; }
+  .big { font: 800 18px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  .hd { font: 600 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B959C; letter-spacing: 2px; }
+  .cap { font: 500 14px Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #8B959C; }
+  .num { font: 800 40px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: -1px; }
+  .eq { font: 400 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B959C; }
+  .tag { font: italic 400 17px Georgia, 'Times New Roman', serif; fill: #E4E8EB; }
+  #sweep { transform-box: fill-box; transform-origin: 0 0; animation: sweep 9s cubic-bezier(.4, 0, .6, 1) infinite; }
+  @keyframes sweep { 0% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } }
+  .lines { animation: fade 9s linear infinite; }
+  @keyframes fade { 0%, 90% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes m0 { 0%, 14.8% { opacity: 0; } 17.8%, 90% { opacity: 1; } 100% { opacity: 0; } } @keyframes m1 { 0%, 29.6% { opacity: 0; } 32.6%, 90% { opacity: 1; } 100% { opacity: 0; } } @keyframes m2 { 0%, 44.4% { opacity: 0; } 47.4%, 90% { opacity: 1; } 100% { opacity: 0; } } @keyframes m3 { 0%, 60.0% { opacity: 0; } 63.0%, 90% { opacity: 1; } 100% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><clipPath id="clip"><rect id="sweep" x="88" y="0" width="776" height="356"/></clipPath></defs>
+<rect width="1000" height="356" rx="10" fill="#0E1113"/>
+<rect x="0.5" y="0.5" width="999" height="355" rx="10" fill="none" stroke="#232A2F"/>
+<text x="92" y="30" class="hd">THE MATHS OF SMALL HABITS</text>
+<text x="860" y="30" class="l" text-anchor="end">one year · log scale</text>
+<line x1="92" x2="860" y1="145.7" y2="145.7" stroke="#232A2F"/><text x="80" y="149.7" class="l" text-anchor="end">0.1</text><line x1="92" x2="860" y1="111.0" y2="111.0" stroke="#232A2F" stroke-dasharray="3 4" stroke-opacity="1.6"/><text x="80" y="115.0" class="l" text-anchor="end">1</text><line x1="92" x2="860" y1="76.3" y2="76.3" stroke="#232A2F"/><text x="80" y="80.3" class="l" text-anchor="end">10</text>
+<g class="lines" clip-path="url(#clip)">
+  <path d="M92.0 111.0 L102.5 110.2 L113.0 109.5 L123.6 108.7 L134.1 108.0 L144.6 107.2 L155.1 106.5 L165.6 105.7 L176.2 105.0 L186.7 104.2 L197.2 103.5 L207.7 102.7 L218.2 102.0 L228.8 101.2 L239.3 100.5 L249.8 99.7 L260.3 99.0 L270.8 98.2 L281.4 97.5 L291.9 96.7 L302.4 96.0 L312.9 95.2 L323.5 94.5 L334.0 93.7 L344.5 93.0 L355.0 92.2 L365.5 91.5 L376.1 90.7 L386.6 90.0 L397.1 89.2 L407.6 88.5 L418.1 87.7 L428.7 87.0 L439.2 86.2 L449.7 85.5 L460.2 84.7 L470.7 84.0 L481.3 83.2 L491.8 82.5 L502.3 81.7 L512.8 81.0 L523.3 80.2 L533.9 79.5 L544.4 78.7 L554.9 78.0 L565.4 77.2 L575.9 76.5 L586.5 75.7 L597.0 75.0 L607.5 74.2 L618.0 73.5 L628.5 72.7 L639.1 72.0 L649.6 71.2 L660.1 70.5 L670.6 69.7 L681.2 69.0 L691.7 68.2 L702.2 67.5 L712.7 66.7 L723.2 66.0 L733.8 65.2 L744.3 64.5 L754.8 63.7 L765.3 63.0 L775.8 62.2 L786.4 61.5 L796.9 60.7 L807.4 60.0 L817.9 59.2 L828.4 58.5 L839.0 57.7 L849.5 57.0 L860.0 56.2" fill="none" stroke="#4FD1C5" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M92.0 111.0 L102.5 111.8 L113.0 112.5 L123.6 113.3 L134.1 114.0 L144.6 114.8 L155.1 115.5 L165.6 116.3 L176.2 117.1 L186.7 117.8 L197.2 118.6 L207.7 119.3 L218.2 120.1 L228.8 120.9 L239.3 121.6 L249.8 122.4 L260.3 123.1 L270.8 123.9 L281.4 124.6 L291.9 125.4 L302.4 126.2 L312.9 126.9 L323.5 127.7 L334.0 128.4 L344.5 129.2 L355.0 129.9 L365.5 130.7 L376.1 131.5 L386.6 132.2 L397.1 133.0 L407.6 133.7 L418.1 134.5 L428.7 135.3 L439.2 136.0 L449.7 136.8 L460.2 137.5 L470.7 138.3 L481.3 139.0 L491.8 139.8 L502.3 140.6 L512.8 141.3 L523.3 142.1 L533.9 142.8 L544.4 143.6 L554.9 144.3 L565.4 145.1 L575.9 145.9 L586.5 146.6 L597.0 147.4 L607.5 148.1 L618.0 148.9 L628.5 149.7 L639.1 150.4 L649.6 151.2 L660.1 151.9 L670.6 152.7 L681.2 153.4 L691.7 154.2 L702.2 155.0 L712.7 155.7 L723.2 156.5 L733.8 157.2 L744.3 158.0 L754.8 158.7 L765.3 159.5 L775.8 160.3 L786.4 161.0 L796.9 161.8 L807.4 162.5 L817.9 163.3 L828.4 164.1 L839.0 164.8 L849.5 165.6 L860.0 166.3" fill="none" stroke="#F2B33D" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g style="animation: m0 9s linear infinite"><circle cx="281.4" cy="97.5" r="3" fill="#4FD1C5"/><text x="281.4" y="87.5" class="l" text-anchor="middle" fill="#4FD1C5">2.4×</text></g><g style="animation: m0 9s linear infinite"><circle cx="281.4" cy="124.6" r="3" fill="#F2B33D"/><text x="281.4" y="142.6" class="l" text-anchor="middle" fill="#F2B33D">0.40×</text></g><text x="281.4" y="188" class="l" text-anchor="middle" style="animation: m0 9s linear infinite">day 90</text><g style="animation: m1 9s linear infinite"><circle cx="470.7" cy="84.0" r="3" fill="#4FD1C5"/><text x="470.7" y="74.0" class="l" text-anchor="middle" fill="#4FD1C5">6.0×</text></g><g style="animation: m1 9s linear infinite"><circle cx="470.7" cy="138.3" r="3" fill="#F2B33D"/><text x="470.7" y="156.3" class="l" text-anchor="middle" fill="#F2B33D">0.16×</text></g><text x="470.7" y="188" class="l" text-anchor="middle" style="animation: m1 9s linear infinite">day 180</text><g style="animation: m2 9s linear infinite"><circle cx="660.1" cy="70.5" r="3" fill="#4FD1C5"/><text x="660.1" y="60.5" class="l" text-anchor="middle" fill="#4FD1C5">14.7×</text></g><g style="animation: m2 9s linear infinite"><circle cx="660.1" cy="151.9" r="3" fill="#F2B33D"/><text x="660.1" y="169.9" class="l" text-anchor="middle" fill="#F2B33D">0.07×</text></g><text x="660.1" y="188" class="l" text-anchor="middle" style="animation: m2 9s linear infinite">day 270</text><g style="animation: m3 9s linear infinite"><circle cx="860.0" cy="56.2" r="4" fill="#4FD1C5"/><text x="872.0" y="61.2" class="big" fill="#4FD1C5">37.8×</text></g><g style="animation: m3 9s linear infinite"><circle cx="860.0" cy="166.3" r="4" fill="#F2B33D"/><text x="872.0" y="171.3" class="big" fill="#F2B33D">0.03×</text></g><text x="860.0" y="188" class="l" text-anchor="middle" style="animation: m3 9s linear infinite">day 365</text>
+<line x1="92" x2="860" y1="212" y2="212" stroke="#232A2F"/>
+<g text-anchor="middle">
+  <text x="320" y="240" class="cap">1% better every day</text>
+  <text x="320" y="282" class="num" fill="#4FD1C5">37.8×</text>
+  <text x="320" y="308" class="eq">1.01<tspan dy="-7" font-size="10">365</tspan></text>
+  <text x="680" y="240" class="cap">1% worse every day</text>
+  <text x="680" y="282" class="num" fill="#F2B33D">0.03×</text>
+  <text x="680" y="308" class="eq">0.99<tspan dy="-7" font-size="10">365</tspan></text>
+  <text x="500" y="340" class="tag">Small edges compound, in markets, in practice and in life.</text>
+</g>
+</svg>

@@ -1,98 +1,125 @@
-<div align="center">
+<p align="center">
+  <img src="assets/readme/banner.svg" width="100%" alt="Satyam Suman. AI · Quant · Competitive Programming. B.Tech, Artificial Intelligence, IIT Gandhinagar, 2025–2029.">
+</p>
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=200&section=header&text=Satyam%20Suman&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%7C%20IIT%20Gandhinagar&descAlignY=58&descSize=18&descColor=a0a0c0" width="100%"/>
+<p align="center">
+  <a href="https://kernel-trojan.github.io/"><img src="https://img.shields.io/badge/Website-151A1D?style=for-the-badge&logo=googlechrome&logoColor=4FD1C5" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/satyamsuman1/"><img src="https://img.shields.io/badge/LinkedIn-151A1D?style=for-the-badge&logo=linkedin&logoColor=4FD1C5" alt="LinkedIn"></a>
+  <a href="mailto:satyam.suman2008@gmail.com"><img src="https://img.shields.io/badge/Email-151A1D?style=for-the-badge&logo=gmail&logoColor=4FD1C5" alt="Email"></a>
+  <a href="https://x.com/kerneltrojan"><img src="https://img.shields.io/badge/X-151A1D?style=for-the-badge&logo=x&logoColor=4FD1C5" alt="X"></a>
+  <a href="https://codeforces.com/profile/Kernel_Trojan"><img src="https://img.shields.io/badge/Codeforces-151A1D?style=for-the-badge&logo=codeforces&logoColor=4FD1C5" alt="Codeforces"></a>
+</p>
 
-<!-- SOCIAL BADGES -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyamsuman1/)
-[![Twitter](https://img.shields.io/badge/Twitter-1D9BF0?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/kerneltrojan)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satyam.suman2008@gmail.com)
+<h3 align="center">About</h3>
 
-<br/>
+<p align="center">
+  I'm in my second year of a B.Tech in Artificial Intelligence at <b>IIT Gandhinagar</b>.<br>
+  I do competitive programming, software development and AI projects,<br>
+  and I'm working towards roles in <b>AI</b> and <b>quant</b>.
+</p>
 
-<!-- VISITOR COUNTER -->
-![Profile Views](https://komarev.com/ghpvc/?username=Kernel-Trojan&color=302b63&style=for-the-badge&label=PROFILE+VIEWS)
+<p align="center">
+  <a href="https://kernel-trojan.github.io/"><b>kernel-trojan.github.io</b></a> → my portfolio
+</p>
 
-</div>
+<br>
 
----
-
-## 👨‍💻 About Me
-
-```text
-> whoami
-```
-
-I'm a **B.Tech student in Artificial Intelligence** at 🎓 **IIT Gandhinagar**. I build things at the intersection of AI and security — and I'm always in the middle of learning something new.
-
-- 🌱 Learning **DSA and Machine Learning**
-- 🔐 Interested in **Cybersecurity** and **Artificial Intelligence**
-- 💬 Always working on something cool.
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Cybersecurity**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-
-**Tools & Infra**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
----
-
-## 📊 GitHub Stats
+<h3 align="center">Skills</h3>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Kernel-Trojan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" height="180"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kernel-Trojan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=6" height="180"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kernel-Trojan&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" width="60%"/>
-
+<table>
+  <tr>
+    <td align="right"><sub><b>LANGUAGES</b></sub></td>
+    <td><img src="https://img.shields.io/badge/Python-151A1D?style=for-the-badge&logo=python&logoColor=4FD1C5" alt="Python"> <img src="https://img.shields.io/badge/C++-151A1D?style=for-the-badge&logo=cplusplus&logoColor=4FD1C5" alt="C++"></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>ML &amp; DATA</b></sub></td>
+    <td><img src="https://img.shields.io/badge/PyTorch-151A1D?style=for-the-badge&logo=pytorch&logoColor=4FD1C5" alt="PyTorch"> <img src="https://img.shields.io/badge/scikit--learn-151A1D?style=for-the-badge&logo=scikitlearn&logoColor=4FD1C5" alt="scikit-learn"> <img src="https://img.shields.io/badge/NumPy-151A1D?style=for-the-badge&logo=numpy&logoColor=4FD1C5" alt="NumPy"> <img src="https://img.shields.io/badge/pandas-151A1D?style=for-the-badge&logo=pandas&logoColor=4FD1C5" alt="pandas"> <img src="https://img.shields.io/badge/Matplotlib-151A1D?style=for-the-badge" alt="Matplotlib"></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>TOOLS</b></sub></td>
+    <td><img src="https://img.shields.io/badge/Git-151A1D?style=for-the-badge&logo=git&logoColor=4FD1C5" alt="Git"> <img src="https://img.shields.io/badge/Linux-151A1D?style=for-the-badge&logo=linux&logoColor=4FD1C5" alt="Linux"> <img src="https://img.shields.io/badge/Docker-151A1D?style=for-the-badge&logo=docker&logoColor=4FD1C5" alt="Docker"></td>
+  </tr>
+</table>
 </div>
 
----
+<br>
 
-## 📈 Contribution Activity
+<h3 align="center">Competitive programming</h3>
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kernel-Trojan&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&hide_border=true" width="95%"/>
-
+<table>
+  <tr>
+    <td align="center" width="200">
+      <a href="https://codeforces.com/profile/Kernel_Trojan"><img src="https://img.shields.io/badge/Codeforces-151A1D?style=for-the-badge&logo=codeforces&logoColor=4FD1C5" alt="Codeforces"></a><br>
+      <code>Kernel_Trojan</code><br>
+      <a href="https://codeforces.com/profile/Kernel_Trojan"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3DKernel_Trojan&query=%24.result%5B0%5D.rating&label=rating&labelColor=151A1D&color=F2B33D&style=flat-square&cacheSeconds=21600" alt="Codeforces rating (live)"></a>
+      <a href="https://codeforces.com/profile/Kernel_Trojan"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3DKernel_Trojan&query=%24.result%5B0%5D.rank&label=rank&labelColor=151A1D&color=4FD1C5&style=flat-square&cacheSeconds=21600" alt="Codeforces rank (live)"></a>
+    </td>
+    <td align="center" width="200">
+      <a href="https://atcoder.jp/users/Kernel_Trojan"><img src="https://img.shields.io/badge/AtCoder-151A1D?style=for-the-badge" alt="AtCoder"></a><br>
+      <code>Kernel_Trojan</code>
+    </td>
+    <td align="center" width="200">
+      <a href="https://www.codechef.com/users/kernel_trojan"><img src="https://img.shields.io/badge/CodeChef-151A1D?style=for-the-badge&logo=codechef&logoColor=4FD1C5" alt="CodeChef"></a><br>
+      <code>kernel_trojan</code>
+    </td>
+    <td align="center" width="200">
+      <a href="https://leetcode.com/u/Kernel_Trojan"><img src="https://img.shields.io/badge/LeetCode-151A1D?style=for-the-badge&logo=leetcode&logoColor=4FD1C5" alt="LeetCode"></a><br>
+      <code>Kernel_Trojan</code>
+    </td>
+  </tr>
+</table>
 </div>
 
----
+<br>
+
+<h3 align="center">Projects</h3>
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://github.com/Kernel-Trojan/WaferMap-Defect-Classifier"><b>WaferMap Defect Classifier</b></a><br>
+      <sub>ES 335 · team of 2</sub>
+      <p>Classifies wafer-map defect patterns with k-means filters and logistic regression, no backprop.</p>
+      <p><sub>Much of the code was written with AI tools; the repo discloses this.</sub></p>
+      <code>Python</code> <code>scikit-learn</code> <code>NumPy</code>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://github.com/Kernel-Trojan/Email-Scrapper"><b>Email-Scrapper</b></a><br>
+      <sub>insIIT team · unfinished</sub>
+      <p>Campus emails to MongoDB for the insIIT app.</p>
+      <p><sub>I wrote the Gmail fetch module and joined the steps together in my fork. The API part is still a stub.</sub></p>
+      <code>Python</code> <code>Gmail API</code> <code>MongoDB</code>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h3 align="center">Positions of responsibility</h3>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-*"Given enough eyeballs, all bugs are shallow." — Linus Torvalds*
-
+<table>
+  <tr>
+    <td align="center" width="400">
+      <b>Technical Council</b><br>
+      <sub>IIT Gandhinagar</sub><br><br>
+      General member<br>
+      <sub>May 2026 – Apr 2027</sub>
+    </td>
+    <td align="center" width="400">
+      <b>Blithchron</b><br>
+      <sub>IIT Gandhinagar's cultural fest</sub><br><br>
+      Tech team member<br>
+      <sub>May 2026 – Apr 2027</sub>
+    </td>
+  </tr>
+</table>
 </div>
+
+<br>
+
+<p align="center">
+  <img src="assets/readme/footer.svg" width="100%" alt="1% better every day for a year is about 37.8×; 1% worse is about 0.03×. Small edges compound: in markets, in practice, in life.">
+</p>
