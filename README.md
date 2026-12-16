@@ -111,7 +111,7 @@
     <td align="center" width="400">
       <b>Blithchron</b><br>
       <sub>IIT Gandhinagar's cultural fest</sub><br><br>
-      Tech team member<br>
+      Senior technical team member<br>
       <sub>May 2026 – Apr 2027</sub>
     </td>
   </tr>
